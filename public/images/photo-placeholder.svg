@@ -1,0 +1,8 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120" role="img" aria-labelledby="title desc">
+  <title id="title">Tidak ada foto</title>
+  <desc id="desc">Placeholder sederhana ketika foto tugas belum tersedia</desc>
+  <rect width="160" height="120" rx="16" fill="#e7efff"/>
+  <path d="M32 80l24-28 18 21 16-18 38 48H32z" fill="#c3d5ff"/>
+  <circle cx="56" cy="46" r="10" fill="#b0c4ff"/>
+  <text x="80" y="102" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#4a5d8c">Belum ada foto</text>
+</svg>
